@@ -1,0 +1,29 @@
+{
+  "float_right": [
+    {"image": 0, "q": 4, "anchor": "options", "width": 4.2},
+    {"image": 1, "q": 5, "anchor": "options", "width": 4.4},
+    {"image": 2, "q": 6, "anchor": "options", "width": 4.3},
+    {"image": 5, "q": 8, "anchor": "options", "width": 2.0},
+    {"image": 6, "q": 9, "anchor": "options", "width": 4.2},
+    {"image": 7, "q": 10, "anchor": "options", "width": 3.3},
+    {"image": 8, "q": 11, "anchor": "options", "width": 4.0},
+    {"image": 9, "q": 12, "anchor": "options", "width": 3.3},
+    {"image": 13, "q": 15, "anchor": "options", "width": 3.5},
+    {"image": 22, "q": 17, "anchor": "subq3", "width": 4.5, "v_offset": 0.72},
+    {"image": 23, "q": 18, "anchor": "subq1", "width": 5.0},
+    {"image": 24, "q": 19, "anchor": "subq2", "width": 4.8}
+  ],
+  "choice_questions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+  "page_break_before_q": [6, 10, 16, 18, 19, 20],
+  "keep_with_next_q": [13],
+  "rows": [
+    {"images": [3, 4], "widths": [3.3, 3.6], "cols": [6.0, 6.0]},
+    {"images": [10, 11, 12], "widths": [1.65, 1.85, 1.9], "cols": [4.4, 4.4, 4.4]},
+    {"images": [14, 15, 16, 17], "widths": [2.15, 2.25, 2.25, 2.25], "cols": [3.8, 3.8, 3.8, 3.8]},
+    {"images": [18, 19], "widths": [3.2, 7.4], "cols": [4.8, 10.0]},
+    {"images": [20, 21], "widths": [6.2, 5.2], "cols": [8.0, 8.0], "captions": ["图3", "图4"]},
+    {"images": [25, 26], "widths": [4.5, 3.3], "cols": [8.0, 8.0]},
+    {"images": [27, 28], "widths": [4.8, 4.0], "cols": [8.0, 8.0], "captions": ["图4", "图5"]},
+    {"images": [29, 30], "widths": [4.4, 4.8], "cols": [8.0, 8.0]}
+  ]
+}

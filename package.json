@@ -1,0 +1,9 @@
+{
+  "name": "scan-pdf-to-word",
+  "version": "1.0.1",
+  "date": "20261227",
+  "private": true,
+  "description": "扫描版PDF转WORD：扫描件/影印件 PDF 转可编辑 Word 并按原版版式精排",
+  "license": "MIT",
+  "author": "iamatium"
+}
